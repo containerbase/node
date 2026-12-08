@@ -1,7 +1,7 @@
 # renovate: datasource=node-version depName=node versioning=node
 ARG NODE_VERSION=24.23.0
 
-FROM ghcr.io/containerbase/base:15.1.17@sha256:5c4ee5348ce6f532313f78b54cb86181ad918c0e1fb4629d707c37eb51d6a069
+FROM ghcr.io/containerbase/base:15.1.18@sha256:b52a6745a1c80fa16ed01fa0a9ff72073060d749c6e4047319a5eec61892e273
 
 ARG NODE_VERSION
 
