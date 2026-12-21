@@ -30,7 +30,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@95ce777ca829d5f9fd55eb91f6595ba3956416a8 # v5.6.8
+        uses: containerbase/internal-tools/setup@9ccf03b4039f815850241e07d1617c85a5e3a1c2 # v5.6.9
         with:
           save-cache: true
 
@@ -90,7 +90,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish to ghcr.io
-        uses: containerbase/internal-tools@95ce777ca829d5f9fd55eb91f6595ba3956416a8 # v5.6.8
+        uses: containerbase/internal-tools@9ccf03b4039f815850241e07d1617c85a5e3a1c2 # v5.6.9
         with:
           command: docker-builder
           platforms: linux/amd64,linux/arm64
